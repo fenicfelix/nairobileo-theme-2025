@@ -14,7 +14,7 @@
     <link href="{{ asset(get_template_url().'css/fontawesome.min.css') }}" rel="stylesheet">
 
     <!-- Custom styles for this template -->
-    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.1') }}" rel="stylesheet">
+    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.2') }}" rel="stylesheet">
 
     {!! get_option('ak_header_js') !!}
 
@@ -35,7 +35,7 @@
                 <a class="navbar-brand my-2" href="{{ route('/') }}"><img src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
                 <span>
                     <a class="navbar-toggler mx-2" href="#">
-                        <i class="fa fa-search text-white"></i>
+                        <i class="fa fa-search text-dark"></i>
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon text-white"></span>
