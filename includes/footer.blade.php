@@ -1,0 +1,37 @@
+</main>
+
+<footer class="bg-dark mt-5 pt-5">
+    <div class="container text-center">
+        <img src="{{ asset(get_template_url().'img/logo.png') }}" alt="">
+        <h4 class="mt-4 text-white">
+            SHARE YOUR STORY
+        </h4>
+        <div class="mt-4">
+            <a href="mailto:{{ get_option('ak_email') }}"><i class="fa fa-envelope"></i> {{ get_option('ak_email') }}</a> <i class="fa fa-circle text-muted text-separator "></i>
+            <a href="tel:{{ get_option('ak_phone_number') }}"><i class="fa fa-phone"></i> {{ get_option('ak_phone_number') }}</a></i>
+        </div>
+        <hr>
+        <p class="text-muted small">&copy; {{ config('cms.app_name') }} <i class="fa fa-circle text-muted text-separator "></i> <span class="developer">Powered by <a href="https://akika.digital">akika.digital</a></span></p>
+    </div>
+</footer>
+
+<div id="sticky-footer">
+    <div class="row">
+        <div class="col-12 text-center">
+            <img src="https://via.placeholder.com/728x90" alt="">
+        </div>
+    </div>
+</div>
+
+<script src="{{ asset(get_template_url().'js/jquery.min.js') }}"></script>
+<script src="{{ asset(get_template_url().'js/bootstrap.bundle.min.js') }}"></script>
+<script src="{{ asset(get_template_url().'js/functions.js') }}"></script>
+
+@yield('scripts')
+
+{!! get_option('ak_footer_js')  !!}
+
+
+</body>
+
+</html>
