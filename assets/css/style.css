@@ -193,9 +193,21 @@ footer a {
   background-color: transparent;
 }
 
+#floating-ad {
+  bottom: 2rem;
+  z-index: 1020;
+  flex-shrink: 0;
+  position: fixed;
+  width: auto;
+  height: auto;
+  background-color: transparent;
+  right: 5rem;
+}
+
 .post-red {
   border-bottom: solid 2px #a6282f;
 }
+
 
 @media (min-width: 1400px) {
 
