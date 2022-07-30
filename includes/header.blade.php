@@ -7,7 +7,7 @@
     <title>{{ $title ?? 'Home - '.config('cms.app_name') }}</title>
     <link rel="icon" type="image/png" href="{{ asset(get_template_url().'img/'.config('cms.app_favicon')) }}"/>
 
-    @include('theme.lnn.includes.meta')
+    @include('theme.nairobileo.includes.meta')
 
     <!-- Bootstrap core CSS -->
     <link href="{{ asset(get_template_url().'css/bootstrap.min.css') }}" rel="stylesheet">
