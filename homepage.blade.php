@@ -94,13 +94,13 @@
         </div>
     </div>
 </div>
-{{-- <div class="row mt-4">
+<div class="row mt-4">
     <div class="col-12">
         <div class="my-2 ad py-2 text-center">
-            <img src="https://via.placeholder.com/728x90" alt="">
+            {!! get_option('ak_default_more_stories') !!}
         </div>
     </div>
-</div> --}}
+</div>
 <div class="row mt-4">
     <div class="col-12 col-md-8">
         <div class="row">
@@ -118,11 +118,15 @@
                 @if ($more_posts)
                     @foreach ($more_posts as $post)
                         @if ($i > 0 && ($i == 1 || $i%4 == 0))
-                            {{-- <div class="row mb-4">
+                            <div class="row mb-4">
                                 <div class="col-12 text-center">
-                                    <img src="https://via.placeholder.com/728x90" alt="">
+                                    <!-- list_item_ad -->
+                                    <ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="-fq-6c+c8+2k-kd" data-ad-client="ca-pub-1820752970258402" data-ad-slot="2802350630"></ins>
+                                    <script>
+                                    (adsbygoogle = window.adsbygoogle || []).push({});
+                                    </script>
                                 </div>
-                            </div> --}}
+                            </div>
                         @endif
                         @include(load_template('more-posts'), ['post' => $post])
                         @php
