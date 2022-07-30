@@ -89,11 +89,11 @@
                     <h4 class="cat-title">Related Topics</h4>
                 </div>
             </div>
-            <div class="col-12">
+            {{-- <div class="col-12">
                 <div class="my-4 ad text-center">
                     {!! get_option('ak_default_related') !!}
                 </div>
-            </div>
+            </div> --}}
             <div class="col-12 mt-2">
                 <ul class="list-inline">
                     @forelse ($post->tags as $tag)
@@ -142,11 +142,11 @@
                 </div>
                 <hr>
             @endif
-            {{-- <div class="col-12">
+            <div class="col-12">
                 <div class="my-4 ad text-center">
                     {!! get_option('ak_default_related') !!}
                 </div>
-            </div> --}}
+            </div>
             <div class="col-12 my-4">
                 <div class="d-flex">
                     <h4 class="cat-title">Leave a comment</h4>
