@@ -23,6 +23,18 @@
     </div>
 </div> --}}
 
+<div id="floating-ad">
+    <!-- /22249745599/floating_banner -->
+    <!-- Eskimi Floating Ad -->
+    <div id='div-gpt-ad-1631629363093-0' style='min-width: 250px; min-height: 250px;'>
+        <script>
+            googletag.cmd.push(function() {
+                googletag.display('div-gpt-ad-1631629363093-0');
+            });
+        </script>
+    </div>
+</div>
+
 <script src="{{ asset(get_template_url().'js/jquery.min.js') }}"></script>
 <script src="{{ asset(get_template_url().'js/bootstrap.bundle.min.js') }}"></script>
 <script src="{{ asset(get_template_url().'js/functions.js') }}"></script>
