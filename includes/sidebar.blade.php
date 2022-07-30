@@ -12,6 +12,11 @@
     <div class="col-12 mt-2">
         {{ social_icons() }}
     </div>
+    <div class="col-12 text-center">
+        <div class="ad py-2">
+            {!! get_option('ak_default_sidebar_2') !!}
+        </div>
+    </div>
     <div class="col-12 my-4">
         <div class="d-flex">
             <h4 class="cat-title">Featured Stories</h4>
@@ -23,9 +28,4 @@
     @if ($featured_posts)
         @each('theme.nairobileo.templates.sidebar-post', $featured_posts, 'post')
     @endif
-    <div class="col-12 text-center">
-        <div class="ad py-2">
-            {!! get_option('ak_default_sidebar_2') !!}
-        </div>
-    </div>
 </div>
