@@ -15,13 +15,13 @@
     </div>
 </footer>
 
-<div id="sticky-footer">
+{{-- <div id="sticky-footer">
     <div class="row">
         <div class="col-12 text-center">
             <img src="https://via.placeholder.com/728x90" alt="">
         </div>
     </div>
-</div>
+</div> --}}
 
 <script src="{{ asset(get_template_url().'js/jquery.min.js') }}"></script>
 <script src="{{ asset(get_template_url().'js/bootstrap.bundle.min.js') }}"></script>

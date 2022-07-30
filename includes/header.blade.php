@@ -88,6 +88,6 @@
     </section>
 
     <main class="container">
-        <div class="my-2 text-center">
+        {{-- <div class="my-2 text-center">
             <img src="https://via.placeholder.com/728x90" alt="">
-        </div>
+        </div> --}}

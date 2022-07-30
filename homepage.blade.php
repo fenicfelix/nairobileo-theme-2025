@@ -94,13 +94,13 @@
         </div>
     </div>
 </div>
-<div class="row mt-4">
+{{-- <div class="row mt-4">
     <div class="col-12">
         <div class="my-2 ad py-2 text-center">
             <img src="https://via.placeholder.com/728x90" alt="">
         </div>
     </div>
-</div>
+</div> --}}
 <div class="row mt-4">
     <div class="col-12 col-md-8">
         <div class="row">
@@ -118,11 +118,11 @@
                 @if ($more_posts)
                     @foreach ($more_posts as $post)
                         @if ($i > 0 && ($i == 1 || $i%4 == 0))
-                            <div class="row mb-4">
+                            {{-- <div class="row mb-4">
                                 <div class="col-12 text-center">
                                     <img src="https://via.placeholder.com/728x90" alt="">
                                 </div>
-                            </div>
+                            </div> --}}
                         @endif
                         @include(load_template('more-posts'), ['post' => $post])
                         @php

@@ -72,13 +72,13 @@
                     </div>
                 </div>
 
-                <div class="row my-4">
+                {{-- <div class="row my-4">
                     <div class="col-12">
                         <div class="ad text-center">
                             <img src="https://via.placeholder.com/300x250" alt="">
                         </div>
                     </div>
-                </div>
+                </div> --}}
             </div>
             {!! prepare_post_body($post) !!}
         </div>
@@ -89,15 +89,15 @@
                     <h4 class="cat-title">Related Topics</h4>
                 </div>
             </div>
-            <div class="col-12">
+            {{-- <div class="col-12">
                 <div class="my-4 ad text-center">
                     <img src="https://via.placeholder.com/728x90" alt="">
                 </div>
-            </div>
+            </div> --}}
             <div class="col-12 mt-2">
                 <ul class="list-inline">
                     @forelse ($post->tags as $tag)
-                        <li class="list-inline-item tag bg-dark rounded text-white px-3 mb-2 font-14"><a href="{{ route('topics', $tag->slug) }}" title="Topic: {{ $tag->name }}">#{{ $tag->name }}</a></li>
+                        <li class="list-inline-item tag bg-brand rounded text-white py-1 px-3 mb-2 font-14"><a href="{{ route('topics', $tag->slug) }}" title="Topic: {{ $tag->name }}">#{{ $tag->name }}</a></li>
                     @empty
                         
                     @endforelse
@@ -142,11 +142,11 @@
                 </div>
                 <hr>
             @endif
-            <div class="col-12">
+            {{-- <div class="col-12">
                 <div class="my-4 ad text-center">
                     <img src="https://via.placeholder.com/728x90" alt="">
                 </div>
-            </div>
+            </div> --}}
             <div class="col-12 my-4">
                 <div class="d-flex">
                     <h4 class="cat-title">Leave a comment</h4>
@@ -183,11 +183,11 @@
             <div class="col-12 mt-2">
                 {{ social_icons() }}
             </div>
-            <div class="col-12 text-center">
+            {{-- <div class="col-12 text-center">
                 <div class="ad py-2">
                     <img src="https://via.placeholder.com/300x250" alt="">
                 </div>
-            </div>
+            </div> --}}
             <div class="col-12 my-4">
                 <div class="d-flex">
                     <h4 class="cat-title">Latest Stories</h4>

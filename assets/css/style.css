@@ -53,6 +53,10 @@ body {
   color: #a6282f;
 }
 
+.bg-brand {
+  background-color: #a6282f;
+}
+
 .bb-solid {
   border-bottom: solid 5px #a6282f;
 }
