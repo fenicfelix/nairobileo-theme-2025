@@ -18,6 +18,8 @@
 
     {!! get_option('ak_header_js') !!}
 
+    {!! get_option('ak_default_header_js') !!}
+
     <!-- Facebook comments plugin -->
     @if (is_single_post_page())
         <div id="fb-root"></div>
@@ -88,6 +90,6 @@
     </section>
 
     <main class="container">
-        {{-- <div class="my-2 text-center">
-            <img src="https://via.placeholder.com/728x90" alt="">
-        </div> --}}
+        <div class="my-2 text-center">
+            {!! get_option('ak_default_top') !!}
+        </div>

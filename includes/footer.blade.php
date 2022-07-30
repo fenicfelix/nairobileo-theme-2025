@@ -15,13 +15,13 @@
     </div>
 </footer>
 
-{{-- <div id="sticky-footer">
+<div id="sticky-footer">
     <div class="row">
         <div class="col-12 text-center">
-            <img src="https://via.placeholder.com/728x90" alt="">
+            {!! get_option('ak_default_sticky_footer') !!}
         </div>
     </div>
-</div> --}}
+</div>
 
 <div id="floating-ad">
     <!-- /22249745599/floating_banner -->
