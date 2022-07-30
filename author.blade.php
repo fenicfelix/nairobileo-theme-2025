@@ -35,7 +35,7 @@
                         @if ($i > 0 && ($i == 1 || $i%4 == 0))
                             <div class="row mb-4">
                                 <div class="col-12 text-center">
-                                    <img src="https://via.placeholder.com/728x90" alt="">
+                                    {!! get_option('ak_default_list_items') !!}
                                 </div>
                             </div>
                         @endif
@@ -67,7 +67,7 @@
             </div>
             <div class="col-12 text-center">
                 <div class="ad py-2">
-                    <img src="https://via.placeholder.com/300x250" alt="">
+                    {!! get_option('ak_default_sidebar_1') !!}
                 </div>
             </div>
             <div class="col-12 my-4">

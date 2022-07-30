@@ -103,13 +103,13 @@
         </div>
     </div>
 </div>
-{{-- <div class="row mt-4">
+<div class="row mt-4">
     <div class="col-12">
         <div class="my-2 ad text-center">
-            <img src="https://via.placeholder.com/728x90" alt="">
+            {!! get_option('ak_default_more_stories') !!}
         </div>
     </div>
-</div> --}}
+</div>
 <div class="row mt-4">
     <div class="col-12 col-md-8">
         <div class="row">
@@ -123,11 +123,11 @@
             <div class="col-12" id="more-stories">
                 @for ($i = 3; $i < sizeof($posts); $i++)
                     @if ($i%4 == 0)
-                        {{-- <div class="row mb-4">
+                        <div class="row mb-4">
                             <div class="col-12 text-center">
-                                <img src="https://via.placeholder.com/728x90" alt="">
+                                {!! get_option('ak_default_list_items') !!}
                             </div>
-                        </div> --}}
+                        </div>
                     @endif
                     @include(load_template('more-posts'), ['post' => $posts[$i]])
                 @endfor

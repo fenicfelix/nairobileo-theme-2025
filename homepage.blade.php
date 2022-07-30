@@ -120,11 +120,7 @@
                         @if ($i > 0 && ($i == 1 || $i%4 == 0))
                             <div class="row mb-4">
                                 <div class="col-12 text-center">
-                                    <!-- list_item_ad -->
-                                    <ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="-fq-6c+c8+2k-kd" data-ad-client="ca-pub-1820752970258402" data-ad-slot="2802350630"></ins>
-                                    <script>
-                                    (adsbygoogle = window.adsbygoogle || []).push({});
-                                    </script>
+                                    {!! get_option('ak_default_list_items') !!}
                                 </div>
                             </div>
                         @endif
