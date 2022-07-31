@@ -23,7 +23,7 @@
         <div class="row">
             <div class="col-12 mb-3">
                 <div class="d-flex">
-                    <h4 class="cat-title">Tpoic: {{ $tag->name }}</h4>
+                    <h4 class="cat-title">Topic: {{ $tag->name }}</h4>
                 </div>
             </div>
             <div class="col-12" id="more-stories">
