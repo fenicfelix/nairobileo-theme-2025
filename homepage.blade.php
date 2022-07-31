@@ -49,7 +49,7 @@
                                 <div class="post-label rounded">{{ $post->post_label }}</div>
                             @endif
                             <a href="{{ $permalink }}" title="{!! $post->title !!}">
-                                <img class="w-100 rounded" src="{{ fetch_image($post->main_image->file_name, "md") }}" alt="{{ $post->main_image->alt_text }}">
+                                <img class="w-100 rounded" src="{{ fetch_image($post->main_image->file_name, "lg") }}" alt="{{ $post->main_image->alt_text }}">
                             </a>
                         </div>
                     @endif
