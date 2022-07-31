@@ -17,7 +17,7 @@
                                 $post = $pinned_posts[$i];
                                 $permalink = get_permalink($post);
                             @endphp
-                            <div class="col-6 col-md-12">
+                            <div class="col-12">
                                 @if ($post->main_image)
                                     <div class="post-img">
                                         @if ($post->post_label)
