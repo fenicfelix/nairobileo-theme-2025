@@ -12,7 +12,7 @@
         <sy:updatePeriod>hourly</sy:updatePeriod>
         <sy:updateFrequency>1</sy:updateFrequency>
 
-        @if (is_array($posts))
+        @if (($posts))
             @foreach ($posts as $post)
                 @php
                     $permalink = get_permalink($post);
@@ -23,7 +23,7 @@
                     <link>{!! $permalink !!}</link>
                     <guid>{!! $permalink !!}</guid>
                     <description>{!! $post->excerpt !!}</description>
-                    <pubDate>{!! date("D, d M Y H:i:s O", strtotime($post->published_on)) !!}</pubDate>
+                    <pubDate>{!! date("D, d M Y H:i:s O", strtotime($post->published_at)) !!}</pubDate>
                 </item>
             @endforeach
             
