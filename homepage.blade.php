@@ -9,7 +9,7 @@
 <div class="row mt-4">
     <div class="col-12 col-md-8">
         <div class="row">
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-4 order-2 order-sm-1">
                 <div class="row">
                     @for ($i = 1; $i <= 2; $i++)
                         @if (isset($pinned_posts[$i]))
@@ -42,7 +42,7 @@
                     $post = $pinned_posts[0];
                     $permalink = get_permalink($post);
                 @endphp
-                <div class="col-12 col-md-8">
+                <div class="col-12 col-md-8 order-1 order-sm-2">
                     @if ($post->main_image)
                         <div class="post-img">
                             @if ($post->post_label)
