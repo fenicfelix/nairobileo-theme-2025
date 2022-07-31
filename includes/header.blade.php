@@ -14,7 +14,7 @@
     <link href="{{ asset(get_template_url().'css/fontawesome.min.css') }}" rel="stylesheet">
 
     <!-- Custom styles for this template -->
-    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.2') }}" rel="stylesheet">
+    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.3') }}" rel="stylesheet">
 
     {!! get_option('ak_header_js') !!}
 
@@ -32,7 +32,7 @@
     <section>
         <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top bb-solid">
             <div class="container">
-                <a class="navbar-brand my-2" href="{{ route('/') }}"><img src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
+                <a class="navbar-brand my-2" href="{{ route('/') }}"><img class="navbar-logo" src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
                 <span>
                     <a class="navbar-toggler mx-2" href="#">
                         <i class="fa fa-search text-dark"></i>

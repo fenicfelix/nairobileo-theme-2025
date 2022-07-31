@@ -234,6 +234,10 @@ footer a {
 }
 
 @media screen and (max-width: 480px) {
+  .navbar-logo {
+    height: 32px;
+  }
+
   .hidden-xs {
     display: none;
   }
