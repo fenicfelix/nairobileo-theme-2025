@@ -35,37 +35,25 @@
                             $latest_stories = latest_stories(12);
                         @endphp
                         
-                        @each('theme.lnn.templates.col-4', $latest_stories, 'post')
+                        @foreach ($latest_stories as $post)
+                            <div class="col-6 col-md-4 mb-3 post-red">
+                                <div class="post">
+                                    @if ($post->main_image)
+                                        <a href="{{ get_permalink($post) }}" title="{!! $post->title !!}">
+                                            <img class="w-100" src="{{ fetch_image($post->main_image->file_name, "md") }}" alt="{{ $post->main_image->alt_text }}">
+                                        </a>
+                                    @endif
+                                    <p class="mt-2">
+                                        <span><a href="{{ get_permalink($post) }}" title="{!! $post->title !!}">{!! $post->title !!}</a></span></br>
+                                        <small><span class="text-muted mt-2">{{ get_time_ago($post) }}</span></small>
+                                    </p>
+                                </div>
+                            </div>
+                        @endforeach
                     </div>
                 </div>
                 <div class="col-12 col-md-4">
-                    <div class="row sticky-top">
-                        <div class="col-12 my-4">
-                            <div class="d-flex">
-                                <h4 class="cat-title">Connect with Us</h4>
-                            </div>
-                        </div>
-                        <div class="col-12 mt-2">
-                        {{ social_icons() }}
-                        </div>
-                        {{-- <div class="col-12 ad text-center py-4">
-                            <p class="ad-title small text-muted">- Advertisement -</p>
-                            <img src="https://via.placeholder.com/336x280?text=Top Banner" alt="">
-                        </div> --}}
-                        @php
-                            $trending_posts = trending_posts(5);
-                        @endphp
-                        @if ($trending_posts)
-                            <div class="col-12 my-4">
-                                <div class="d-flex">
-                                    <h4 class="cat-title">Trending</h4>
-                                </div>
-                            </div>
-                            <div class="row">
-                                @each('theme.lnn.templates.simple-trending', $trending_posts, 'post')
-                            </div>
-                        @endif
-                    </div>
+                    @include('theme.nairobileo.includes.sidebar')
                 </div>
             </div>
         </div>
