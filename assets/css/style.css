@@ -208,7 +208,17 @@ footer a {
   border-bottom: solid 2px #a6282f;
 }
 
+#div-breaking-news {
+  background: #a62d2f;
+}
 
+.breaking-news-body a {
+  color: #FFFFFF;
+}
+
+.breaking-news-body a:hover {
+  text-decoration: underline;
+}
 
 @media (min-width: 1400px) {
 

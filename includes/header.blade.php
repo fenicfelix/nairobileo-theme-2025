@@ -89,6 +89,25 @@
         </nav>
     </section>
 
+    @php
+        $breaking_news = get_breaking_news($global_post ?? NULL);
+    @endphp
+    @if ($breaking_news)
+        @php
+            $breaking_news_utm_tag = "/?utm_source=website&utm_medium=Breaking+News&utm_campaign=Breaking+News&utm_id=Breaking+News&utm_term=Breaking+News&utm_content=Breaking+News";
+            $permalink = get_permalink($breaking_news) . $breaking_news_utm_tag;
+        @endphp
+        <section>
+            <div id="div-breaking-news" class="breaking-news py-2 px-4">
+                <div class="container text-white my-4">
+                    <h1 class="breaking-news-title fw-bold"> <i class="fas fa-microphone"></i> BREAKING NEWS <span class="ms-2">:</span></h1>
+                    <hr>
+                    <h2 class="breaking-news-body"><a href="{{ $permalink }}" title="{!! $breaking_news->title !!}">{!! $breaking_news->title !!}</a></h2>
+                </div>
+            </div>
+        </section>
+    @endif
+
     <main class="container">
         <div class="my-2 text-center">
             {!! get_option('ak_default_top') !!}
