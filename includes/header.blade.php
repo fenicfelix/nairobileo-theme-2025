@@ -14,7 +14,7 @@
     <link href="{{ asset(get_template_url().'css/fontawesome.min.css') }}" rel="stylesheet">
 
     <!-- Custom styles for this template -->
-    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.5') }}" rel="stylesheet">
+    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.6') }}" rel="stylesheet">
 
     {!! get_option('ak_header_js') !!}
 

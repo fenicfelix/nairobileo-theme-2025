@@ -12,6 +12,7 @@ body {
 .navbar-toggler {
   padding: 0.25rem 0.5rem;
   border: none;
+  font-size: 1.75rem;
 }
 
 .hidden {
