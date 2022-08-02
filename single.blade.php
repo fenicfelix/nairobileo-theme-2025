@@ -105,40 +105,42 @@
             </div>
             <hr>
             @if ($post->previous || $post->next)
-                <div class="row">
-                    @if ($post->previous)
-                        @php
-                            $permalink = route('post', [$post->previous->category->slug, $post->previous->id, $post->previous->slug]);
-                        @endphp
-                        <div class="col-md-6">
-                            <div class="row">
-                                <div class="col-12">
-                                    <p class="prev-post-nav post-nav font-14"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->previous->title !!}"><i class="fa fa-arrow-left mr-2"></i> Previous Post</a></p>
+                <div class="col-12">
+                    <div class="row">
+                        @if ($post->previous)
+                            @php
+                                $permalink = route('post', [$post->previous->category->slug, $post->previous->id, $post->previous->slug]);
+                            @endphp
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <p class="prev-post-nav post-nav font-14"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->previous->title !!}"><i class="fa fa-arrow-left mr-2"></i> Previous Post</a></p>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h3 class="font-18 fw-bold"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->previous->title !!}">{!! $post->previous->title !!}</a></h3>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="row">
-                                <div class="col-12">
-                                    <h3 class="font-18 fw-bold"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->previous->title !!}">{!! $post->previous->title !!}</a></h3>
+                        @endif
+                        
+                        @if ($post->next)
+                            @php
+                                $permalink = route('post', [$post->next->category->slug, $post->next->id, $post->next->slug]);
+                            @endphp
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <p class="next-post-nav post-nav fw text-end font-14"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->next->title !!}">Next Post <i class="fa fa-arrow-right ml-2"></i></a></p>
+                                    </div>
+                                    <div class="col-12">
+                                        <h3 class="font-18 fw-bold text-end"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->next->title !!}">{!! $post->next->title !!}</a></h3>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                    @endif
-                    
-                    @if ($post->next)
-                        @php
-                            $permalink = route('post', [$post->next->category->slug, $post->next->id, $post->next->slug]);
-                        @endphp
-                        <div class="col-md-6">
-                            <div class="row">
-                                <div class="col-12">
-                                    <p class="next-post-nav post-nav fw text-end font-14"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->next->title !!}">Next Post <i class="fa fa-arrow-right ml-2"></i></a></p>
-                                </div>
-                                <div class="col-12">
-                                    <h3 class="font-18 fw-bold text-end"><a href="{{ $permalink }}" class="text-dark" title="{!! $post->next->title !!}">{!! $post->next->title !!}</a></h3>
-                                </div>
-                            </div>
-                        </div>
-                    @endif
+                        @endif
+                    </div>
                 </div>
                 <hr>
             @endif
@@ -152,23 +154,23 @@
                     <h4 class="cat-title">Leave a comment</h4>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="fb-comments" data-href="{{ url()->current() }}" data-width="100%" data-numposts="5"></div>
-                </div>
+            <div class="col-12">
+                <div class="fb-comments" data-href="{{ url()->current() }}" data-width="100%" data-numposts="5"></div>
             </div>
             <div class="col-12 my-4">
                 <div class="d-flex">
                     <h4 class="cat-title">Related stories</h4>
                 </div>
             </div>
-            <div class="row">
-                @php
-                    $more_posts = fetch_posts_by_category($global_post->category->id, 6, 0);
-                @endphp
-                @if ($more_posts)
-                    @each('theme.nairobileo.templates.tile', $more_posts, 'post')
-                @endif
+            <div class="col-12">
+                <div class="row">
+                    @php
+                        $more_posts = fetch_posts_by_category($global_post->category->id, 6, 0);
+                    @endphp
+                    @if ($more_posts)
+                        @each('theme.nairobileo.templates.tile', $more_posts, 'post')
+                    @endif
+                </div>
             </div>
         </div>
 
