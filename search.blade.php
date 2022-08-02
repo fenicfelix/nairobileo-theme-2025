@@ -54,12 +54,14 @@
                     @endforeach
                 @endif
             </div>
-            <div class="col-12" id="div-load-more" >
-                <a id="action-load-more" href="#" data-href="{{ route("load_more", ["type" => "search", "value" => $request->input('query')]) }}" class="btn btn-danger">Load More</a>
-                <span id="ajax-load-more" class="form-text ms-2 hidden">
-                    <i class="fas fa-spinner fa-spin"></i> <small>Please wait...</small>
-                </span>
-            </div>
+            @if ($request->input('query'))
+                <div class="col-12" id="div-load-more" >
+                    <a id="action-load-more" href="#" data-href="{{ route("load_more", ["type" => "search", "value" => $request->input('query')]) }}" class="btn btn-danger">Load More</a>
+                    <span id="ajax-load-more" class="form-text ms-2 hidden">
+                        <i class="fas fa-spinner fa-spin"></i> <small>Please wait...</small>
+                    </span>
+                </div>
+            @endif
         </div>
 
     </div>

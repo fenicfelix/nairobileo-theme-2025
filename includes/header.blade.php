@@ -14,7 +14,7 @@
     <link href="{{ asset(get_template_url().'css/fontawesome.min.css') }}" rel="stylesheet">
 
     <!-- Custom styles for this template -->
-    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.4') }}" rel="stylesheet">
+    <link href="{{ asset(get_template_url().'css/style.css?v=1.0.5') }}" rel="stylesheet">
 
     {!! get_option('ak_header_js') !!}
 
@@ -34,12 +34,12 @@
             <div class="container">
                 <a class="navbar-brand my-2" href="{{ route('/') }}"><img class="navbar-logo" src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
                 <span>
-                    <a class="navbar-toggler mx-2" href="#">
+                    <a class="navbar-toggler" href="{{ route('search') }}">
                         <i class="fa fa-search text-dark"></i>
                     </a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon text-white"></span>
-                    </button>
+                    <a class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="fa fa-bars text-dark"></i>
+                    </a>
                 </span>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
                     <ul class="navbar-nav me-auto">
