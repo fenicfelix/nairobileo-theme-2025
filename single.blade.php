@@ -80,7 +80,7 @@
                     </div>
                 </div>
             </div>
-            {!! prepare_post_body($post) !!}
+            {!! prepare_post_body($post, "ak_default_mid_content_1", "ak_default_mid_content_2") !!}
         </div>
 
         <div class="row">
