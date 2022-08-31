@@ -15,7 +15,7 @@
     <div class="col-12 col-md-8">
         <h4 class="fw-bold"><a href="{{ get_permalink($post) }}" title="{!! $post->title !!}">{!! $post->title !!}</a></h4>
         <p class="mt-2">
-            <small><span class="text-muted mt-2"> <i class="fa fa-calendar me-2"></i>{{ date('M d, Y') .' at '.date('h:m A') }}</span></small>
+            <small><span class="text-muted mt-2"> <i class="fa fa-calendar me-2"></i>{{ date('M d, Y') .' at '.date('h:i A') }}</span></small>
         </p>
         <p class="text-muted font-14">
             {!! substr(strip_tags($post->excerpt ?? $post->body), 0, 180)."..." !!}
