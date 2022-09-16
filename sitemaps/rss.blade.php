@@ -4,7 +4,7 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#">
 
     <channel>
-        <title>{!! 'Nairobi Leo' !!}</title>
+        <title>{{ config('cms.app_name') }}</title>
         <atom:link href="{!! $feed_url !!}" rel="self" type="application/rss+xml" />
         <link>{!! route('/') !!}</link>
         <description>{!! $page_description !!}</description>
@@ -13,6 +13,7 @@
         <dc:creator>{!! 'akika.digital@gmail.com' !!}</dc:creator>
         <sy:updatePeriod>hourly</sy:updatePeriod>
         <sy:updateFrequency>1</sy:updateFrequency>
+        <ttl>10</ttl>
 
         @if (($posts))
             @foreach ($posts as $post)

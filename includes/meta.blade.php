@@ -5,7 +5,7 @@
             "@context": "https://schema.org",
             "@type": "WebSite",
             "url": "{{ url()->full() }}",
-            "name": "{{ config('cms.app_name') }}",
+            "name": "{{ get_option('ak_app_title') }}",
             "description": "{{ $description ?? '' }}",
             "potentialAction": [
                 {
@@ -22,7 +22,7 @@
                 "@context": "https://schema.org",
                 "@type": "Organization",
                 "url": "{{ config('cms.app_url') }}",
-                "name": "{{ config('cms.app_name') }}",
+                "name": "{{ get_option('ak_app_title') }}",
                 "description": "{{ $description ?? '' }}",
                 "logo": "{{ $logo ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}"
             }
@@ -32,7 +32,7 @@
             {
                 "@context": "http://schema.org",
                 "@type": "Person",
-                "name": "{{ config('cms.app_name') }}",
+                "name": "{{ get_option('ak_app_title') }}",
                 "url": "{{ config('cms.app_url') }}",
                 "sameAs": [
                             "{{ get_option('ak_facebook') }}",
@@ -49,22 +49,22 @@
         <meta http-equiv="Content-Type" content="text/html" charset="utf-8"/>
         {{-- <link rel="author" href="https://plus.google.com/u/2/b/114686037262219247919/" /> --}}
         <meta http-equiv="content-language" content="en-GB">
-        <meta name="copyright" content="This is a product of {{ config('cms.app_name') }}"/>
+        <meta name="copyright" content="This is a product of {{ get_option('ak_app_title') }}"/>
         <meta name="description" content="{{ $description ?? '' }}"/>
         <meta name="keywords" content="{{ $keywords ?? '' }}"/>
         <meta name="robots" content="index/follow"/>
-        <meta name="DC.title" content="{{ $title ?? '' ?? 'Home - '.config('cms.app_name') }}"/>
-        <meta name="author" content="{{ config('cms.app_name') }}">
+        <meta name="DC.title" content="{{ $title ?? '' ?? 'Home - '.get_option('ak_app_title') }}"/>
+        <meta name="author" content="{{ get_option('ak_app_title') }}">
         <meta name="section" content="News"/>
 
-        <meta content="{{ config('cms.app_name') }}" name="source"/>
+        <meta content="{{ get_option('ak_app_title') }}" name="source"/>
         <meta content="{{ $pubdate ?? date("Y-m-d H:i:sP") }}" name="pubdate"/>
         <meta name="keywords" content="{{ $keywords ?? ''}}"/>
         <meta property="fb:app_id" content="{{ config('cms.facebook_id') }}"/>
         <meta property="fb:pages" content="{{ config('cms.facebook_pages') }}"/>
-        <meta property="og:site_name" content="{{ config('cms.app_name') }}"/>
+        <meta property="og:site_name" content="{{ get_option('ak_app_title') }}"/>
         <meta property="og:type" content="article"/>
-        <meta property="og:title" content="{{ $title ?? '' ?? 'Home - '.config('cms.app_name')}}"/>
+        <meta property="og:title" content="{{ $title ?? '' ?? 'Home - '.get_option('ak_app_title')}}"/>
         <meta property="og:url" content="<{{ url()->full() }}"/>
         <meta property="og:description" content="{{ $description ?? '' }}"/>
         <meta property="og:image" content="{{ $image ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}"/>
