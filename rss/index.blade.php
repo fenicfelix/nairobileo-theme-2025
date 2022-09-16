@@ -35,7 +35,7 @@
                                 </tr>
                                 @foreach ($categories as $category)
                                     <tr>
-                                        <td>{!! $category->name !!}</td>
+                                        <td>{!! ucwords(strtolower($category->name)) !!}</td>
                                         <td><a href="{{ route('category_rss', $category->slug) }}">{{ route('category_rss', $category->slug) }}</a></td>
                                     </tr>
                                 @endforeach
