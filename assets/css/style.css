@@ -226,6 +226,11 @@ footer a {
   text-decoration: underline;
 }
 
+.table-rss a {
+  color: #a6292f;
+  font-style: italic;
+}
+
 @media (min-width: 1400px) {
 
   .container,
