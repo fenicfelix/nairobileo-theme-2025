@@ -65,7 +65,7 @@
         <meta property="og:site_name" content="{{ get_option('ak_app_title') }}"/>
         <meta property="og:type" content="article"/>
         <meta property="og:title" content="{{ $title ?? '' ?? 'Home - '.get_option('ak_app_title')}}"/>
-        <meta property="og:url" content="<{{ url()->full() }}"/>
+        <meta property="og:url" content="{{ url()->full() }}"/>
         <meta property="og:description" content="{{ $description ?? '' }}"/>
         <meta property="og:image" content="{{ $image ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}"/>
         <meta property="og:image:secure_url" content="{{ $image ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}" />
