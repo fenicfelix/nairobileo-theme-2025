@@ -89,7 +89,7 @@
                 $latest_posts = latest_stories(5);
             @endphp
             @if ($latest_posts)
-                @each('theme.nairobileo.templates.sidebar-post', $latest_posts, 'post')
+                @each(load_template('sidebar-post'), $latest_posts, 'post')
             @endif
         </div>
     </div>
