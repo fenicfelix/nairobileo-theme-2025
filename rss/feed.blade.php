@@ -5,12 +5,12 @@
 
     <channel>
         <title>{{ config('cms.app_name') }}</title>
-        <atom:link href="{!! $feed_url !!}" rel="self" type="application/rss+xml" />
-        <link>{!! route('/') !!}</link>
-        <description>{!! $page_description !!}</description>
-        <lastBuildDate>{!! date("D, d M Y H:i:s O") !!}</lastBuildDate>
-        <language>{!! $page_language !!}</language>
-        <dc:creator>{!! 'akika.digital@gmail.com' !!}</dc:creator>
+        <atom:link href="{{ $feed_url }}" rel="self" type="application/rss+xml" />
+        <link>{{ route('/') }}</link>
+        <description>{{ $page_description }}</description>
+        <lastBuildDate>{{ date("D, d M Y H:i:s O") }}</lastBuildDate>
+        <language>{{ $page_language }}</language>
+        <dc:creator>{{ 'akika.digital@gmail.com' }}</dc:creator>
         <sy:updatePeriod>hourly</sy:updatePeriod>
         <sy:updateFrequency>1</sy:updateFrequency>
         <ttl>10</ttl>
@@ -22,11 +22,11 @@
                 @endphp
         
                 <item>
-                    <title>{!! xml_convert($post->title) !!}</title>
-                    <link>{!! $permalink !!}</link>
-                    <guid>{!! $permalink !!}</guid>
-                    <description>{!! $post->excerpt !!}</description>
-                    <pubDate>{!! date("D, d M Y H:i:s O", strtotime($post->published_at)) !!}</pubDate>
+                    <title>{{ ($post->title) }}</title>
+                    <link>{{ $permalink }}</link>
+                    <guid>{{ $permalink }}</guid>
+                    <description>{{ $post->excerpt }}</description>
+                    <pubDate>{{ date("D, d M Y H:i:s O", strtotime($post->published_at)) }}</pubDate>
                 </item>
             @endforeach
             

@@ -20,4 +20,7 @@
         @if (get_option('ak_tiktok'))
             <li class="list-inline-item ms-2"><a href="{{ get_option('ak_tiktok') }}" target="_blank" title="Tiktok"><i class="fab social fa-2x fa-tiktok tiktok"></i></a></li>
         @endif
+        @if (get_option('ak_rss_feed'))
+            <li class="list-inline-item ms-2"><a href="{{ get_option('ak_rss_feed') }}" target="_blank" title="RSS Feeds"><i class="fas social fa-2x fa-rss rss"></i></a></li>
+        @endif
     </ul>
