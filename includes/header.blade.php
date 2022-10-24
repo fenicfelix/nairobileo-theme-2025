@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ $title ?? 'Home - '.config('cms.app_name') }}</title>
+    <title>{{ $title ?? 'Home - '.get_option('ak_app_title') }}</title>
     <link rel="icon" type="image/png" href="{{ asset(get_template_url().'img/'.config('cms.app_favicon')) }}"/>
 
     @include('theme.nairobileo.includes.meta')
