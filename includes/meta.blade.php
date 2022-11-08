@@ -21,7 +21,7 @@
             {
                 "@context": "https://schema.org",
                 "@type": "Organization",
-                "url": "{{ config('cms.app_url') }}",
+                "url": "{{ url()->full() }}",
                 "name": "{{ get_option('ak_app_title') }}",
                 "description": "{{ $description ?? '' }}",
                 "logo": "{{ $logo ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}"
@@ -33,7 +33,7 @@
                 "@context": "http://schema.org",
                 "@type": "Person",
                 "name": "{{ get_option('ak_app_title') }}",
-                "url": "{{ config('cms.app_url') }}",
+                "url": "{{ url()->full() }}",
                 "sameAs": [
                             "{{ get_option('ak_facebook') }}",
                             "{{ get_option('ak_twitter') }}",
@@ -60,8 +60,8 @@
         <meta content="{{ get_option('ak_app_title') }}" name="source"/>
         <meta content="{{ $pubdate ?? date("Y-m-d H:i:sP") }}" name="pubdate"/>
         <meta name="keywords" content="{{ $keywords ?? ''}}"/>
-        <meta property="fb:app_id" content="{{ config('cms.facebook_id') }}"/>
-        <meta property="fb:pages" content="{{ config('cms.facebook_pages') }}"/>
+        <meta property="fb:app_id" content="{{ get_option('ak_facebook_id') }}"/>
+        <meta property="fb:pages" content="{{ get_option('ak_facebook_pages') }}"/>
         <meta property="og:site_name" content="{{ get_option('ak_app_title') }}"/>
         <meta property="og:type" content="article"/>
         <meta property="og:title" content="{{ $title ?? '' ?? 'Home - '.get_option('ak_app_title')}}"/>
@@ -81,6 +81,6 @@
         <meta name="twitter:image" content="{{ $image ?? asset(get_template_url().'img/'.config('cms.app_icon_dark')) }}"/>
         <meta name="twitter:image:alt" content="{{ $title ?? '' }}"/>
         <meta name="twitter:url" content="{{ url()->full() }}"/>
-        <meta name="twitter:domain" content="{{ config('cms.app_url') }}"/>
+        <meta name="twitter:domain" content="{{ url()->full() }}"/>
         <meta name="developer" content="akika.digital">
         <meta name="developer:email" content="akika.digital@gmail.com">
