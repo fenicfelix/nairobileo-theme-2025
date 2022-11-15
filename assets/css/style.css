@@ -180,7 +180,8 @@ figcaption {
 }
 
 .mid-content-also-read ol li,
-.mid-content-also-read ol li a {
+.mid-content-also-read ol li a,
+.post-content a {
   color: #a6282f;
   margin-bottom: 10px;
   text-decoration: underline;
