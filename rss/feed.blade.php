@@ -6,7 +6,7 @@
     <channel>
         <title>{{ $title ?? '' }}</title>
         <atom:link href="{{ $feed_url }}" rel="self" type="application/rss+xml" />
-        <link>{{ route('/') }}</link>
+        <link>{{ url()->current() }}</link>
         <description>{{ $page_description }}</description>
         <lastBuildDate>{{ date("D, d M Y H:i:s O") }}</lastBuildDate>
         <language>{{ $page_language }}</language>
@@ -16,7 +16,7 @@
         <ttl>10</ttl>
         <image>
             <title>{{ $title ?? '' }}</title>
-            <link>{{ route('/') }}</link>
+            <link>{{ url()->current() }}</link>
             <url>{{ asset(get_template_url().'img/logo.png') }}</url>
             <description>{{ $page_description }}</description>
         </image>
