@@ -26,12 +26,11 @@
                     <link>{{ $permalink }}</link>
                     <guid>{{ $permalink }}</guid>
                     <description>{{ $post->excerpt }}</description>
-                    <image:image xmlns:image="{{ ($post->main_image) ? fetch_image($post->main_image->file_name, "original") : "" }}"></image:image>
-                    {{-- <image>
+                    <image>
                         <url>{{ ($post->main_image) ? fetch_image($post->main_image->file_name, "original") : "" }}</url>
                         <title>{{ ($post->main_image) ? $post->main_image->title : "" }}</title>
                         <link>{{ $permalink }}</link>
-                    </image> --}}
+                    </image>
                     <pubDate>{{ date("D, d M Y H:i:s O", strtotime($post->published_at)) }}</pubDate>
                 </item>
             @endforeach
