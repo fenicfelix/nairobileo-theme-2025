@@ -28,7 +28,7 @@
                     <description>{{ $post->excerpt }}</description>
                     <image>
                         <url>{{ ($post->main_image) ? fetch_image($post->main_image->file_name, "original") : "" }}</url>
-                        <title>{{ ($post->main_image) ? $post->main_image->title : "" }}</title>
+                        <title>{{ ($post->title) }}</title>
                         <link>{{ $permalink }}</link>
                     </image>
                     <pubDate>{{ date("D, d M Y H:i:s O", strtotime($post->published_at)) }}</pubDate>
