@@ -20,8 +20,8 @@
 
     {!! get_option('ak_default_header_js') !!}
 
-    <!-- Facebook comments plugin -->
     @if (is_single_post_page())
+        <!-- Facebook comments plugin -->
         <div id="fb-root"></div>
         <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v8.0&appId=986190658718024&autoLogAppEvents=1" nonce="ZMY9Xd5o"></script>
     @endif
