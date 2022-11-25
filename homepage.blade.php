@@ -114,6 +114,7 @@
             <div class="col-12">
                 @php
                     $i = 0;
+                    $more_posts = fetch_latest_excluded_posts(20, 0);
                 @endphp
                 @if ($more_posts)
                     @foreach ($more_posts as $post)

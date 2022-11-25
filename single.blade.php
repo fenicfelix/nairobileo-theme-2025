@@ -112,7 +112,7 @@
                     <div class="row">
                         @if ($post->previous)
                             @php
-                                $permalink = route('post', [$post->previous->category->slug, $post->previous->id, $post->previous->slug]);
+                                $permalink = get_permalink($post->previous);
                             @endphp
                             <div class="col-md-6">
                                 <div class="row">
@@ -130,7 +130,7 @@
                         
                         @if ($post->next)
                             @php
-                                $permalink = route('post', [$post->next->category->slug, $post->next->id, $post->next->slug]);
+                                $permalink = get_permalink($post->next);
                             @endphp
                             <div class="col-md-6">
                                 <div class="row">
