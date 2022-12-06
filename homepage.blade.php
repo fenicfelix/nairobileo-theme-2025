@@ -111,7 +111,7 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-12">
+            <div class="col-12" id="more-stories">
                 @php
                     $i = 0;
                     $more_posts = fetch_latest_excluded_posts(20, 0);
@@ -132,6 +132,12 @@
                     @endforeach
                 @endif
             </div>
+            <div class="col-12 mt-4" id="div-load-more" >
+                <a id="action-load-more" href="#" data-href="{{ route("load_more", ["type" => "homepage", "value" => "homepage"]) }}" class="btn btn-danger">Load More</a>
+                <span id="ajax-load-more" class="form-text ms-2 hidden">
+                    <i class="fas fa-spinner fa-spin"></i> <small>Please wait...</small>
+                </span>
+            </div>
         </div>
     </div>
     <div class="col-12 col-md-4">
@@ -142,5 +148,9 @@
 @endsection
 
 @section("scripts")
+
+<script>
+    var page = 3;
+</script>
 
 @endsection
