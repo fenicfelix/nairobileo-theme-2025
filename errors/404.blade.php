@@ -53,7 +53,7 @@
                     </div>
                 </div>
                 <div class="col-12 col-md-4">
-                    @include('theme.nairobileo.includes.sidebar')
+                    @include('theme.nairobileo.templates.sidebar')
                 </div>
             </div>
         </div>
