@@ -43,37 +43,27 @@
                 </span>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
                     <ul class="navbar-nav me-auto">
-                        <li class="nav-item">
-                            <a class="nav-link {{ is_homepage() ? 'active' : ''}}" aria-current="page" href="{{ route('/') }}">HOME</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('news') ? 'active' : ''}}" href="{{ route('category', 'news') }}">NEWS</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('business') ? 'active' : ''}}" href="{{ route('category', 'business') }}">BUSINESS</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('entertainment') ? 'active' : ''}}" href="{{ route('category', 'entertainment') }}">ENTERTAINMENT</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('features') ? 'active' : ''}}" href="{{ route('category', 'features') }}">FEATURES</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('opinions') ? 'active' : ''}}" href="{{ route('category', 'opinions') }}">OPINION</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link {{ page_is('videos') ? 'active' : ''}}" href="{{ route('category', 'videos') }}">VIDEOS</a>
-                        </li>
+                        @php
+                            $data = [
+                                'container' => '',
+                                'slug' => 'top-menu',
+                                'menu_wrapper' => '',
+                                'menu_item_wrapper' => '<li class="nav-item">%%</li>',
+                                'link_class' => 'nav-link text-uppercase',
+                            ];
+                            get_menu($data);
+                        @endphp
                         @auth
                             <li class="nav-item dropdown">
                                 <a class="nav-link no-decoration dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                    <i class="fa fa-user"></i>
+                                    <img class="rounded-circle" src="{{ session('thumbnail') }}" height="24" alt="">
                                 </a>
                                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                    <li><a class="dropdown-item" href="{{ route('dashboard') }}" target="blank">Dashboard</a></li>
-                                    <li><a class="dropdown-item" href="{{ route('posts.index', 'all') }}" target="blank">Posts</a></li>
-                                    <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="{{ route('profile') }}" target="blank">My Profile</a></li>
+                                    <li><a id="logout" class="dropdown-item" href="#" target="blank">Logout</a></li>
+                                    <form action="{{ route('logout') }}" method="POST" id="logout-form">
+                                        @csrf
+                                    </form>
                                 </ul>
                             </li>
                         @endauth
