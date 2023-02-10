@@ -37,8 +37,7 @@
 
 <script src="{{ asset(get_template_url().'js/jquery.min.js') }}"></script>
 <script src="{{ asset(get_template_url().'js/bootstrap.bundle.min.js') }}"></script>
-<script src="{{ asset(get_template_url().'js/functions.js?v=1.0.2.1') }}"></script>
-<script src="http://platform.twitter.com/widgets.js"></script>
+<script src="{{ asset(get_template_url().'js/functions.js?v=1.0.3') }}"></script>
 
 @yield('scripts')
 
