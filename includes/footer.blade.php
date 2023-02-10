@@ -37,7 +37,7 @@
 
 <script src="{{ asset(get_template_url().'js/jquery.min.js') }}"></script>
 <script src="{{ asset(get_template_url().'js/bootstrap.bundle.min.js') }}"></script>
-<script src="{{ asset(get_template_url().'js/functions.js?v=1.0.2') }}"></script>
+<script src="{{ asset(get_template_url().'js/functions.js?v=1.0.2.1') }}"></script>
 
 @yield('scripts')
 

@@ -12,6 +12,7 @@ $(document).ready(function () {
     }
     $(document).on("click", ".social_share_wideweb", function (e) {
         e.preventDefault();
+        alert("Loading: " + $(this).data("href"));
         return openWindow($(this).data("href"));
     });
 
