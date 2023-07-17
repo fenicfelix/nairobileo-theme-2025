@@ -13,7 +13,7 @@
     @if ($pages)
         @foreach ($pages as $page)
             <url>
-                <loc>{{ url($page->slug) }}</loc>
+                <loc>{{ url($page->slug.".html") }}</loc>
                 <lastmod>{{ gmdate('Y-m-d\TH:i:s+00:00', strtotime($page->updated_at)) }}</lastmod>
                 <changefreq>weekly</changefreq>
                 <priority>0.8</priority>
