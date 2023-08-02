@@ -75,10 +75,10 @@
                 <div class="row my-4">
                     <div class="col-12">
                         <div class="ad text-center">
-                            {{-- {!! get_option('ak_default_summary') !!} --}}
-                             <div id="elm-esk-3835114571254-ghq">
+                            {!! get_option('ak_default_summary') !!}
+                             {{-- <div id="elm-esk-3835114571254-ghq">
                                 <script>esadt.cmd.push({ render: ["esk-3835114571254-ghq", "elm-esk-3835114571254-ghq", {"macro": "%%CLICK_URL_UNESC%%"}] });</script>
-                            </div>
+                            </div> --}}
                         </div>
                     </div>
                 </div>
@@ -190,8 +190,8 @@
             </div>
             <div class="col-12 text-center">
                 <div class="ad py-2">
-                    {{-- {!! get_option('ak_default_sidebar_1') !!} --}}
-                    <div id="elm-esk-23064231079-bfm">
+                    {!! get_option('ak_default_sidebar_1') !!}
+                    {{-- <div id="elm-esk-23064231079-bfm">
                         <script>
                             esadt.cmd.push({
                                 render: ['esk-23064231079-bfm', 'elm-esk-23064231079-bfm', {
@@ -199,7 +199,7 @@
                                 }]
                             });
                         </script>
-                    </div>
+                    </div> --}}
                 </div>
             </div>
             <div class="col-12 my-4">
