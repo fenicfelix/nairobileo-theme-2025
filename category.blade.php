@@ -46,7 +46,7 @@
                     @endfor
                 </div>
             </div>
-            @if ($posts[0])
+            @if ($posts && isset($posts[0]))
                 @php
                     $post = $posts[0];
                     $permalink = get_permalink($post);
