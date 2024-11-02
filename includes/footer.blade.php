@@ -11,7 +11,7 @@
             <a href="tel:{{ get_option('ak_phone_number') }}"><i class="fa fa-phone"></i> {{ get_option('ak_phone_number') }}</a></i>
         </div>
         <hr>
-        <p class="text-muted small">&copy; {{ get_option('ak_app_title') }} <i class="fa fa-circle text-muted text-separator "></i> <span class="developer">Powered by <a href="https://akika.digital">akika.digital</a></span></p>
+        <p class="text-muted small">Copyright &copy; {{ get_option('ak_app_title') }} 2024</p>
     </div>
 </footer>
 
