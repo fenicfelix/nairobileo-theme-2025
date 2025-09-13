@@ -32,7 +32,7 @@
     <section>
         <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top bb-solid">
             <div class="container">
-                <a class="navbar-brand my-2" href="{{ route('/') }}"><img class="navbar-logo" src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
+                <a class="navbar-brand my-2" href="{{ route('/') }}"><img class="navbar-logo" height="50" src="{{ asset(get_template_url().'img/logo.png') }}" alt="NairobiLeo Logo"></a>
                 <span>
                     <a class="navbar-toggler" href="{{ route('search') }}">
                         <i class="fa fa-search text-dark"></i>

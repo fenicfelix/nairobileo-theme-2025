@@ -36,7 +36,7 @@
                                 if($authors++ > 0) echo '<span class="author-separator">, </span>';
                             @endphp
                             <a href="{{ route('author', $author->username) }}" title="Posts by {{ $author->display_name }}" class="author url fn" rel="author">{{ $author->display_name }}</a>
-                        @empty
+                            @empty
                             
                         @endforelse
                     </span>
@@ -85,6 +85,25 @@
             </div>
             {!! prepare_post_body($post, "ak_default_mid_content_1", "ak_default_mid_content_2") !!}
         </div>
+        <div class="card">
+            <div class="card-body">
+                @php
+                    $authors = 0;
+                @endphp
+                @forelse ($post->authors as $author)
+                    @php
+                        if($authors++ > 0) echo '<span class="author-separator">, </span>';
+                    @endphp
+                    <a href="{{ route('author', $author->username) }}" title="Posts by {{ $author->display_name }}" class="fw-bold" rel="author">
+                        <h5 class="cat-title">{{ $author->display_name }}</h5>
+                    </a>
+                    <p class="mt-3 fst-italic text-muted">{{ $author->biography }}</p>
+                @empty
+
+                @endforelse
+            </div>
+        </div>
+
 
         <div class="row">
             <div class="col-12 mt-4">
@@ -154,6 +173,7 @@
             </div>
             <div class="col-12 my-4">
                 <div class="d-flex">
+                    <ins style="width: 0px;height:0px" data-width="0" data-height="0" class="t536e43cf30" data-domain="//data852.click" data-affquery="/90811545ce50c5529bad/536e43cf30/?placementName=default"><script src="//data852.click/js/responsive.js" async></script></ins>
                     <h4 class="cat-title">Leave a comment</h4>
                 </div>
             </div>
